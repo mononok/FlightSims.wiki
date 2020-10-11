@@ -12,6 +12,12 @@ Cohokum.exeは落としてくる（32のやつね）。
 一応インストールした直後にやったほうがいいかも。
 Demo版に日本語版のファイルを移して英語製品版にするという方法もある。
 </pre>
+--> Languageの下、Tlate0.dat他を英語版にする。
+--> audioの下、sound.dat、sound.hdrを英語版にする。
+
+# 日本語版のままDX8対応
+
+* https://web.archive.org/web/20020203210814/http://www.mediaquest.co.jp/faq_w.htm
 
 
 
@@ -24,5 +30,11 @@ Demo版に日本語版のファイルを移して英語製品版にするとい�
 > というコマンドラインを追加して性能を落とすといい感じになる。
 > うちのは両方とも0.4（元の性能の40%だと思う)。
 > 日本語版で効くかどうかは分かりません。</pre>
+* Mouse look
+> <pre>
+> ショートカットを右クリックしてプロパティ
+> C:\Program Files\Razorworks\cohokum\cohokum160w1.exe -mouselook:1
+> 線の部分を追加
+> </pre>
 
 # [[リンク]]
