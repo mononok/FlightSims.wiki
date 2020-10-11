@@ -37,4 +37,15 @@
 > 線の部分を追加
 > </pre>
 
-# [[リンク]]
+# リンク
+
+## Razerwork's archive
+* https://web.archive.org/web/20040216012447/http://www.razorworks.com/enemyengaged/index.html
+
+## メディアクエスト
+* https://web.archive.org/web/20020203210814/http://www.mediaquest.co.jp/faq_w.htm
+
+## 2ch
+* http://yasai.2ch.net/test/read.cgi/gay/998328959/
+
+
