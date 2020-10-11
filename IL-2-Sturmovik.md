@@ -1,3 +1,3 @@
 # リンク
 
-https://wikiwiki.jp/il2/
+* [[IL-2 Strumovik wiki|https://wikiwiki.jp/il2/]]
