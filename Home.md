@@ -1,4 +1,4 @@
-Welcome to the FlightSims wiki!
+すでに旧式となったFlightSimsをWindows10で動作させるwikiです。
 
 * EECH [[Enemy Engage Comanche & Hokum]]
 * FALCON4.0 [[Falcon4.0]]
