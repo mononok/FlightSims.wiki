@@ -39,6 +39,9 @@
 
 # リンク
 
+## EECH Central
+* http://eechcentral.simhq.com/index.php?title=Main_Page
+
 ## Razerwork's archive
 * https://web.archive.org/web/20040216012447/http://www.razorworks.com/enemyengaged/index.html
 
