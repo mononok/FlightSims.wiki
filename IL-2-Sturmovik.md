@@ -1,3 +1,3 @@
 # リンク
 
-http://eechcentral.simhq.com/index.php?title=Main_Page
+https://wikiwiki.jp/il2/
