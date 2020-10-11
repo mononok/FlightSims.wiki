@@ -1,3 +1,3 @@
 Welcome to the FlightSims wiki!
 
-[[FlightSims]]
+[[Flight Sims]]
