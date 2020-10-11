@@ -39,16 +39,12 @@
 
 # リンク
 
-## EECH Central
-* http://eechcentral.simhq.com/index.php?title=Main_Page
+## [[EECH Central|http://eechcentral.simhq.com/index.php?title=Main_Page]]
 
-## Razerwork's archive
-* https://web.archive.org/web/20040216012447/http://www.razorworks.com/enemyengaged/index.html
+## [[Razerwork's archive|https://web.archive.org/web/20040216012447/http://www.razorworks.com/enemyengaged/index.html]]
 
-## メディアクエスト
-* https://web.archive.org/web/20020203210814/http://www.mediaquest.co.jp/faq_w.htm
+## [[メディアクエスト archive|https://web.archive.org/web/20020203210814/http://www.mediaquest.co.jp/faq_w.htm]]
 
-## 2ch
-* http://yasai.2ch.net/test/read.cgi/gay/998328959/
+## [[2ch コマンチＶＳほっかむり|https://medaka.5ch.net/test/read.cgi/fly/985977806/]]
 
 
