@@ -1,0 +1,66 @@
+StreamDeckに組み込まれたHTML5プロパティインスペクターが、貴方のプラグインと
+StreamDeckアプリケーションのプロパティペイン間での通信を可能にします。
+
+標準HTML5をベースにしたPropertyInspectorなら、好きなようにアイテムを配置するのも簡単です。
+
+Elgato製 [[https://developer.elgato.com/documentation/stream-deck/samples/pisamples/]]プラグインは
+PropertyInspectorにて、全てのHTMLエレメントのデモを見ることができます。
+
+h2. General Operation
+
+h2. Adding elements
+
+h2. Supported Types
+
+* [[SDPI:Textfield]]
+* [[SDPI:Textarea]]
+* [[SDPI:Button]]
+* [[SDPI:Select]]
+* [[SDPI:Checkbox]]
+* [[SDPI:Radio]]
+* [[SDPI:Color]]
+* [[SDPI:Date/Time]]
+* [[SDPI:List]]
+* [[SDPI:Tables]]
+* [[SDPI:File]]
+* [[SDPI:Group]]
+* [[SDPI:Line]]
+* [[SDPI:Heading]]
+* [[SDPI:Meter]]
+* [[SDPI:Progress]]
+* [[SDPI:Details]]
+* [[SDPI:Message]]
+
+h2. Interactivity
+
+h2. PI Lifecycle events
+
+PropertyInspectorが閉じられるときにイベントが発生します。
+このListenerを定義することができます。
+
+* beforeunload-event
+<pre><code>window.addEventListener('beforeunload', function (e) {
+    e.preventDefault();
+    sendValueToPlugin('propertyInspectorWillDisappear', 'property_inspector');
+    // Don't set a returnValue to the event, otherwise Chromium with throw an error.
+});</code></pre>
+
+* pagehide-event
+<pre><code>/** the pagehide event is fired, when the view disappears */
+window.addEventListener('pagehide', function (event) {
+    sendValueToPlugin('propertyInspectorPagehide', 'property_inspector');
+});</code></pre>
+
+* unload-event
+<pre><code>/** the unload event is fired, when the PI will finally disappears */
+window.addEventListener('unload', function (event) {
+    sendValueToPlugin('propertyInspectorDisconnected', 'property_inspector');
+});</code></pre>
+
+h2. Sample Property Inspector
+
+h2. Debugging
+
+chromeのデフォルトで、<pre><code>http://localhost:23654/</code></pre> が使用できる。
+
+
