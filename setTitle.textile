@@ -1,0 +1,37 @@
+h2. 動的にactionのタイトルを変更する。
+
+<pre><code>var json = {
+    "event": "setTitle",
+    "context": opaqueValue,
+    "payload": {
+        "title": "MyTitle",
+        "target": software, hardware or both,
+        "state": 0-based integer
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|setTitle|
+|context|An opaque value identifying the instance's action you want to modify.|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|title|表示するタイトル文字、このパラメータが空の時は、ユーザーが設定したタイトルとなる。|
+|target|表示する対象物
+- hardware and software (0) (デフォルトはこれ)
+- hardware (1)
+- software (2)|
+|state|actionが複数のステートを持つときだけ有効なパラメータ、0を基底にしたactionの状態変数
+設定されていないときは、すべての状態をとる。|
+
+h3. 注意
+
+ハードウェア、ソフトウェアでタイトルを表示したいのなら、StreamDeckのウィンドウ上の
+checkboxを有効にする必要があります。
+
+!https://developer.elgato.com/documentation/stream-deck/images/events_showtitle.png!
+
