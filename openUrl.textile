@@ -1,0 +1,19 @@
+h2. デフォルトブラウザーでURLを開く。
+
+<pre><code>var json = {
+    "event": "openUrl",
+    "payload": {
+        "url": "https://www.elgato.com"
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|openUrl|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|url|デフォルトブラウザーで開きたいURL|
