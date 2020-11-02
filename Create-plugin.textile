@@ -1,0 +1,33 @@
+h2. セットアップ
+
+StreamDeckのプラグイン作成を始めるには、下記の二つが必要となる。
+
+* StreamDeck ハードウェア
+* 最新のStreamDeckアプリケーション。Version4.1以降が必要 [[https://www.elgato.com/gaming/downloads]]
+
+h2. プラグインの作成方法
+
+もっとも簡単なプラグインを作成するには
+* 1. StreamDeckアプリケーションのサンプルプログラムをインストールする。
+* 2. StreamDeckアプリケーションを終了する。
+* 3. Finder/Explorerを使ってインストールされたプラグインファイル位置を特定する。
+<pre>Plugins</pre>フォルダー内に <pre>.sdPlugin</pre>拡張子がついたファイルを見つける。
+macOSでは<pre><code>~/Library/Application Support/com.elgato.StreamDeck/Plugins/</code></pre>
+Windowsでは<pre><code>%appdata%\Elgato\StreamDeck\Plugins\</code></pre>にある。
+* 4. フォルダー名を別なURIに変更する。例えば <pre><code>com.example.myplugin.sdPlugin</code></pre>
+* 5. <pre><code>manifest.json</code></pre>ファイルを編集し、UUID、name、plugin name、author等を変更する。
+
+StreamDeckアプリケーションを再度立ち上げると、カスタムカテゴリーに、作成したプラグインが表示されているはずです。
+
+h2. Debugging
+
+* macOS
+* Windows
+レジストリーエディターを使ってレジストリーを編集する。
+<pre><code>@ HKEY_CURRENT_USER\Software\Elgato Systems GmbH\StreamDeck
+
+html_remote_debugging_enabledを１にする。
+</code></pre>
+
+そして、<pre>http://localhost:23654/</pre>に、Chromeでアクセスする。
+
