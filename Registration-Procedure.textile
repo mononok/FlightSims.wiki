@@ -13,7 +13,7 @@ h3. 1. Javascriptプラグインの登録方法
 
 * ポート番号と共にWebSocketを作る。
 <pre><code>websocket = new WebSocket("ws://localhost:" + inPort);</code></pre>
-* WebSocketがOpenすると、プラグインは登録するためのスペシャルデータを必要とする。
+* WebSocketがOpenすると、プラグインを登録するためのスペシャルデータを必要とする。
 <pre><code>websocket.onopen = function()
 {
     // WebSocket is connected, register the plugin
