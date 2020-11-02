@@ -1,0 +1,8 @@
+h2. plugin が sendToPropertyInspector イベントを使った時に発生する。
+
+<pre><code>var json = {
+  "action": "com.elgato.example.action1", 
+  "event": "sendToPropertyInspector", 
+  "context": opaqueValue, 
+  "payload": {<json data>}
+};</code></pre>
