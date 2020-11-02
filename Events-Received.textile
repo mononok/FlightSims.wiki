@@ -24,10 +24,10 @@ h2. 2. "プラグイン"が受け取るイベント
 例えば、新しいインスタンスを選択しているとき。|
 |[[propertyInspectorDidDisappear]]|StreamDeckソフトウェアのPropertyInspectorが取り除かれたときに発生する。
 例えば、違うインスタンスを選択したとき。|
-|[[sendToPlugin]]| *PropertyInspector* が *sendToPlugin* イベントを使ったときに発生する。|
+|[[r:sendToPlugin]]| *PropertyInspector* が *sendToPlugin* イベントを使ったときに発生する。|
 
 h2. 3. "Property Inspector"が受け取るイベント
 
 |_.イベント|_.説明|
-|[[sendToPropertyInspector]]| *plugin* が *sendToPropertyInspector* イベントを使った時に発生する。 |
+|[[r:sendToPropertyInspector]]| *plugin* が *sendToPropertyInspector* イベントを使った時に発生する。 |
 
