@@ -1,0 +1,37 @@
+h2. デバッグログをログファイルに出力する。
+
+<pre><code>var json = {
+    "event": "logMessage",
+    "payload": {
+        "message": "Hello World!"
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|logMessage|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|message|文字列|
+
+h3. その他
+
+ログはプラグイン毎に分けられてDiskに記録されます。
+
+* macOS では
+<pre>
+~/Library/Logs/StreamDeck
+</pre>
+
+* Windows では
+<pre>
+%appdata%\Elgato\StreamDeck\logs\
+</pre>
+
+ログファイルはStreamDeckアプリケーションが起動するたびにローテーションします。
+
+このAPIはStreamDeck4.1から利用可能となる。
