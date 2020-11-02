@@ -17,8 +17,8 @@ h2. 2. "プラグイン"が受け取るイベント
 |[[titleParametersDidChange]]|ユーザが、タイトルかタイトルパラメータを変更したときに発生する。|
 |[[deviceDidConnect]]|デバイスがコンピューターに接続したときに発生する。|
 |[[deviceDidDisconnect]]|デバイスがコンピューターから切断されたときに発生する。|
-|[[applicationDidLaunch]]|アプリが起動されたときに発生する。|
-|[[applicationDidTerminate]]|アプリが終了されたときに発生する。|
+|[[applicationDidLaunch]]|アプリケーションが起動したときに発生する。|
+|[[applicationDidTerminate]]|アプリケーションが終了したときに発生する。|
 |[[systemDidWakeUp]]|コンピューターがSleepから起きたときに発生する。|
 |[[propertyInspectorDidAppear]]|StreamDeckソフトウェアのPropertyInspectorが表示されたときに発生する。
 例えば、新しいインスタンスを選択しているとき。|
