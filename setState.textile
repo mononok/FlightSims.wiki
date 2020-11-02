@@ -1,0 +1,21 @@
+h2. Multiple stateをサポートしている場合のstateを変更する。
+
+<pre><code>var json = {
+    "event": "setState",
+    "context": opaqueValue,
+    "payload": {
+        "state": 0-based integer
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|setState|
+|context|An opaque value identifying the instance's action.|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|state|0を基底としたinteger value|
