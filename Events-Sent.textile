@@ -17,9 +17,9 @@ h2. 2. "プラグイン"が送信できるイベント
 |[[showOk]]|一時的にaction上にOKアイコンを表示する。|
 |[[setState]]|Multiple stateをサポートしている場合のstateを変更する。|
 |[[switchToProfile]]|設定済みのプロファイルにスイッチする。|
-|[[sendToPropertyInspector]]|PropertyInspectorにPayloadを送信する。|
+|[[s:sendToPropertyInspector]]|PropertyInspectorにPayloadを送信する。|
 
 h2. 3. "PropertyInspector"が送信できるイベント
 
 |_.イベント|_.説明|
-|[[sendToPlugin]]|プラグインにPayloadを送信する。|
+|[[s:sendToPlugin]]|プラグインにPayloadを送信する。|
