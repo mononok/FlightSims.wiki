@@ -1,0 +1,30 @@
+h2. プラグインの登録方法
+
+* Javascriptプラグイン
+** [[connectElgatoStreamDeckSocket]]()関数が呼び出されます。
+* C++ 又は Objective-Cプラグイン
+** main()関数が呼び出されます。
+
+h3. 1. Javascriptプラグインの登録方法
+
+下記の関数が定義されていなければならない。
+<pre><code>function connectElgatoStreamDeckSocket(inPort, inPluginUUID, inRegisterEvent, inInfo)</code></pre>
+この関数はプラグインがロードされた時に呼び出される。
+
+* ポート番号と共にWebSocketが作られる。
+<pre><code>websocket = new WebSocket("ws://localhost:" + inPort);</code></pre>
+* WebSocketがOpenすると、プラグインは登録するためのスペシャルデータを必要とする。
+<pre><code>websocket.onopen = function()
+{
+    // WebSocket is connected, register the plugin
+    var json = {
+        "event": inRegisterEvent,
+        "uuid": inPluginUUID
+    };
+
+    websocket.send(JSON.stringify(json));
+};</code></pre>
+* この２つの処理を実行した後、プラグインはfunctionからイベントを受け取る。
+<pre><code>websocket.onmessage = function (evt)</code></pre>
+
+_inInfo_ パラメータについては、[[Info Parameter]]章に記述されている。
