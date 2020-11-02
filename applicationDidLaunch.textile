@@ -1,0 +1,32 @@
+h2. アプリが起動されたときに発生する。
+
+プラグインは他のアプリケーションが起動・終了したことを通知するよう要求できる。
+そのためには、manifest.json内に 通知要求を求めるアプリケーションの一覧を記述した *ApplicationsToMonitor* を記述しなければならない。
+macOSでは、アプリケーションバンドル識別子、Windowsでは、exeファイル名を記述する。
+
+macOSを例にとると
+<pre><code>"ApplicationsToMonitor": {
+    "mac": [
+        "com.apple.mail"
+    ]
+]</code></pre>
+
+監視しているアプリケーションが起動したとき、プラグインは *applicationDidLaunch* イベントを受け取る。
+<pre><code>var json = {
+    "event": "applicationDidLaunch",
+    "payload" : {
+        "application": "com.apple.mail"
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|applicationDidLaunch|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|application|起動したアプリケーション識別子|
+
