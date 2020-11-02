@@ -17,9 +17,23 @@ var json = {
 };
 </code></pre>
 
+h3. メンバー
+
 |_.メンバー|_.説明|
 |action|固有のアクションID|
 |event|didReceiveSettings|
 |context|An opaque value identifying the instance's action.|
 |device|認識したデバイスの Opaque 値|
 |payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|settings|固有データが詰まっているjsonオブジェクト|
+|coordinates|actionが発生したとき動作するもの|
+|state|actionが複数のステートを持つとき(manifest.jsonで規定される)だけ有効なパラメータ
+0を基底にしたactionの状態変数|
+|isInMultiAction|内部的にMulti actionのとき規定する。|
+---
+
+このAPIは、StreamDeck 4.1で導入された。
