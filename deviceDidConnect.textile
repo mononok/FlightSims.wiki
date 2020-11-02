@@ -1,0 +1,33 @@
+h2. デバイスがコンピューターに接続したときに発生する。
+
+<pre><code>var json = {
+    "event": "deviceDidConnect",
+    "device": opaqueValue,
+     "deviceInfo": {
+        "name": "Device Name",
+        "type": 0,
+         "size": {
+            "columns": 5,
+            "rows": 3
+        }
+    },
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|deviceDidConnect|
+|device|認識したデバイスの Opaque 値|
+|deviceInfo|jsonオブジェクト|
+
+h3. deviceInfo
+
+|_.deviceInfo|_.説明|
+|type|デバイスの種類、下記の値をとる。
+- kESDSDKDeviceType_StreamDeck (0)
+- kESDSDKDeviceType_StreamDeckMini (1)
+- kESDSDKDeviceType_StreamDeckXL (2)
+- kESDSDKDeviceType_StreamDeckMobile (3) 
+- kESDSDKDeviceType_CorsairGKeys (4)|
+|size|このデバイスの、キー列数と行数|
+|name|ユーザーがつけたデバイス名称|
