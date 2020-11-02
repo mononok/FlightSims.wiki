@@ -9,16 +9,16 @@ h2. action instanceの固有データを保存する。
 h3. メンバー
 
 |_.メンバー|_.説明|
-|event|didReceiveSettings|
+|event|setSettings|
 |context|An opaque value identifying the instance's action or Property Inspector.
 PropertyInspectorでは、connectElgatoStreamDeckSocket関数のパラメータとして受け取る。|
 |payload|jsonオブジェクト|
 
 h3. 注意
 
-この関数をプラグインが呼び出した場合、自動的にPropertyInspectorは、新しい設定情報と共に *didReceiveSettings* イベントを受け取る。
+この関数をプラグインが呼び出した場合、自動的にPropertyInspectorは、新しい設定情報と共に [[didReceiveSettings]] イベントを受け取る。
 
-同様に、この関数をPropertyInspectorが呼び出した場合、自動的にプラグインは、新しい設定情報と共に *didReceiveSettings* イベントを受け取る。
+同様に、この関数をPropertyInspectorが呼び出した場合、自動的にプラグインは、新しい設定情報と共に [[idReceiveSettings]] イベントを受け取る。
 
 ---
 
