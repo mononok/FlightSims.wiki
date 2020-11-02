@@ -6,3 +6,14 @@ h2. plugin が sendToPropertyInspector イベントを使った時に発生す�
   "context": opaqueValue, 
   "payload": {<json data>}
 };</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|action|アクションID|
+|event|sendToPropertyInspector|
+|context|An opaque value identifying the instance's action.|
+|payload|jsonオブジェクト|
+
+PropertyInspectorは、非同期イベント [[sendToPropertyInspector]] を受け取る。
+
