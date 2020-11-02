@@ -1,0 +1,26 @@
+h2. getGlobalSettings() APIを呼んだあとデータを受け取った時に発生する。
+
+<pre><code>
+var json = {
+  "event": "didReceiveGlobalSettings", 
+  "payload": {
+    "settings": {<json data>}
+    }
+  }
+};
+</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|didReceiveGlobalSettings|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|settings|固有データが詰まっているjsonオブジェクト|
+
+---
+
+このAPIは、StreamDeck 4.1で導入された。
