@@ -1,4 +1,4 @@
-h2. plugin が sendToPropertyInspector イベントを使った時に発生する。
+h2. PropertyInspectorにPayloadを送信する。
 
 <pre><code>var json = {
   "action": "com.elgato.example.action1", 
