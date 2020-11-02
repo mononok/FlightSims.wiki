@@ -1,0 +1,31 @@
+inActionInfoパラメータは、Stringified JSONオブジェクトで、下記の情報を含んでいる。
+
+<pre><code>{
+  "action": "com.elgato.analogclock.action", 
+  "context": opaqueValue, 
+  "device": opaqueValue, 
+  "payload": {
+    "settings": {<json data>},
+    "coordinates": {
+      "column": 2, 
+      "row": 1
+    }
+  }
+}
+</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|action|action毎の識別子。Multiple Actionをサポートしているなら、どのactionが発生したか？この値を使って見分ける.。|
+|context|Instance'sActionを識別するためのOpaqueValue。[[setTitle]]APIのような複数の関数で必要となる。|
+|device|デバイスを識別するためのOpaqueValue|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|settings|設定と保存ができるデータを含んだjsonオブジェクト|
+|coordinates|発生したActionの位置|
+
+
