@@ -28,9 +28,7 @@ h3. その他
 </pre>
 
 * Windows では
-<pre>
-%appdata%\Elgato\StreamDeck\logs\
-</pre>
+<pre>%appdata%\Elgato\StreamDeck\logs\</pre>
 
 ログファイルはStreamDeckアプリケーションが起動するたびにローテーションします。
 
