@@ -1,0 +1,28 @@
+h2. 設定済みのプロファイルにスイッチする。
+
+<pre><code>var json = {
+    "event": "switchToProfile",
+    "context": opaqueValue,
+    "device": opaqueValue,
+    "payload": {
+        "profile": "ProfileName"
+    }
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|switchToProfile|
+|context|An opaque value identifying the plugin. This value should be set to the PluginUUID received during the registration procedure.|
+|device|デバイス識別子|
+|payload|jsonオブジェクト|
+
+h3. Payload
+
+|_.Payload|_.説明|
+|profile|スイッチしたいプロファイル名。プロファイル名はmanifest.jsonで与えられた名称と一致してなければならない。|
+
+h3. 注意
+
+プラグインは、manifest.json に記述されているプロファイルにのみスイッチできます。
+_profile_ が空の場合、StreamDeckアプリケーションは、それまで選択されていたプロファイルに切り戻します。
