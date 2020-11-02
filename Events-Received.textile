@@ -1,0 +1,32 @@
+h2. 1. "プラグイン" と "Property Inspector"の両方が受け取るイベント
+
+|_.イベント|_.説明|
+|[[didReceiveSettings|#aaa]]| *getSettings()* APIを呼んだあとデータを受け取った時に発生する。|
+|didReceiveGlobalSettings| *getGlobalSettings()* APIを呼んだあとデータを受け取った時に発生する。|
+
+h2. 2. "プラグイン"が受け取るイベント
+
+|_.イベント|_.説明|
+|keyDown|ユーザーがキーを押した時に発生する。|
+|KeyUp|ユーザーがキーから放したときに発生する。|
+|willApper| *instance of action*がStreamDeckに表示されたとき
+例えば、ハードウェアが最初に挿されたとき、又は
+フォルダーに入っている *action* が起きたとき。|
+|willDisapper||
+|titleParametersDidChange||
+|deviceDidConnect||
+|deviceDidDisconnect||
+|applicationDidLaunch||
+|applicationDidTerminate||
+|systemDidWakeUp||
+|propertyInspectorDidAppear||
+|propertyInspectorDidDisappear||
+|sendToPlugin|
+
+h2. 3. "Property Inspector"が受け取るイベント
+
+|_.イベント|_.説明|
+|sendToPlugin||
+
+
+h3. aaa
