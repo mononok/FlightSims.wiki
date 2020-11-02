@@ -2,31 +2,32 @@ h2. 1. "プラグイン" と "Property Inspector"の両方が受け取るイベ�
 
 |_.イベント|_.説明|
 |[[didReceiveSettings]]| *getSettings()* APIを呼んだあとデータを受け取った時に発生する。|
-|didReceiveGlobalSettings| *getGlobalSettings()* APIを呼んだあとデータを受け取った時に発生する。|
+|[[didReceiveGlobalSettings]]| *getGlobalSettings()* APIを呼んだあとデータを受け取った時に発生する。|
 
 h2. 2. "プラグイン"が受け取るイベント
 
 |_.イベント|_.説明|
-|keyDown|ユーザーがキーを押した時に発生する。|
-|KeyUp|ユーザーがキーから放したときに発生する。|
-|willApper| *instance of action*がStreamDeckに表示されたとき
+|[[keyDown]]|ユーザーがキーを押した時に発生する。|
+|[[KeyUp]]|ユーザーがキーから放したときに発生する。|
+|[[willApper]]| *instance of action*がStreamDeckに表示されたとき
 例えば、ハードウェアが最初に挿されたとき、又は
 フォルダーに入っている *action* が起きたとき。|
-|willDisapper||
-|titleParametersDidChange||
-|deviceDidConnect||
-|deviceDidDisconnect||
-|applicationDidLaunch||
-|applicationDidTerminate||
-|systemDidWakeUp||
-|propertyInspectorDidAppear||
-|propertyInspectorDidDisappear||
-|sendToPlugin|
+|[[willDisapper]]| *instance of action* がStreamDeckより消えたとき
+例えば、プロファイルやフォルダーが切り替わったとき。|
+|[[titleParametersDidChange]]|ユーザが、タイトルかタイトルパラメータを変更したときに発生する。|
+|[[deviceDidConnect]]|デバイスがコンピューターに接続したときに発生する。|
+|[[deviceDidDisconnect]]|デバイスがコンピューターから切断されたときに発生する。|
+|[[applicationDidLaunch]]|アプリが起動されたときに発生する。|
+|[[applicationDidTerminate]]|アプリが終了されたときに発生する。|
+|[[systemDidWakeUp]]|コンピューターがSleepから起きたときに発生する。|
+|[[propertyInspectorDidAppear]]|StreamDeckソフトウェアのPropertyInspectorが表示されたときに発生する。
+例えば、新しいインスタンスを選択しているとき。|
+|[[propertyInspectorDidDisappear]]|StreamDeckソフトウェアのPropertyInspectorが取り除かれたときに発生する。
+例えば、違うインスタンスを選択したとき。|
+|[[sendToPlugin]]| *PropertyInspector* が *sendToPlugin* イベントを使ったときに発生する。|
 
 h2. 3. "Property Inspector"が受け取るイベント
 
 |_.イベント|_.説明|
-|sendToPlugin||
+|[[sendToPlugin]]| *plugin* が *sendToPropertyInspector* イベントを使った時に発生する。 |
 
-
-h3. aaa
