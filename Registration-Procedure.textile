@@ -27,3 +27,19 @@ h3. 1. Javascriptプラグインの登録方法
 <pre><code>websocket.onmessage = function (evt)</code></pre>
 
 _inInfo_ パラメータについては、[[Info Parameter]]章に記述されている。
+
+h3. 2. コンパイル型プラグインの登録方法
+
+コンパイル型プラグイン(C++, Objective-C)の場合は、コマンドラインツールが下記のパラメータと共に実行される。
+
+|_.Parameter|_.説明|
+|-port| "-port" という文字列|
+| _port_ | WebSocketを作成するときに使うポート番号。|
+|-pluginUUID| "-pluginUUID" という文字列|
+| _UUID_ | 固有の識別子、WebSocketをOpenしたあとのプラグイン登録に必須|
+|-registerEvent| "-registerEvent" という文字列|
+| _event_ |イベントタイプ、WebSocketをOpenしたあとのプラグイン登録に必須|
+| -info | "-info" という文字列|
+| _info_ | Stringified json、StreamDeckアプリケーション情報とデバイス情報を含んでいる。|
+
+_info_ は [[Info parameter]]にて記述されている。
