@@ -39,6 +39,7 @@
 |devicePixelRatio|StreamDeckアプリケーションが高DPIで動作しているときのピクセルレシオ。|
 
 h3. アプリケーションオブジェクトは、下記のパラメータを含んでいる。
+
 |_.application|_.説明|
 |language|StreamDeckアプリケーションが動作している言語。有効な値は、en, fr, de, es, ja, zh_CN|
 |platform|StreamDeckアプリケーションが動作しているプラットフォーム。有効な値は
@@ -47,10 +48,12 @@ h3. アプリケーションオブジェクトは、下記のパラメータを�
 |version|StreamDeckアプリケーションのバージョン番号|
 
 h3. プラグインオブジェクトは、下記のパラメータを含んでいる。
+
 |_.plugin|_.説明|
 |version|manifest.jsonに書かれているプラグインのバージョン番号|
 
 h3. デバイス情報配列は、下記のパラメータを含んでいる
+
 |_.devices|_.説明|
 |id|デバイスを識別するためのOpaque value|
 |type|デバイスの種類、下記の値をとる。
