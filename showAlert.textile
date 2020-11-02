@@ -1,0 +1,13 @@
+h2. 一時的にaction上に警告アイコンを表示する。
+
+<pre><code>var json = {
+    "event": "showAlert",
+    "context": opaqueValue,
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|showAlert|
+|context|An opaque value identifying the instance's action.|
+
