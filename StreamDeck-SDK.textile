@@ -1,0 +1,11 @@
+StreamDeck SDK (Japanese)
+
+* [[Events Received]] 受信イベント一覧
+* [[Events Sent]]　送信イベント一覧
+* [[Registration Procedure]] 登録方法と処理内容
+* [[Property Inspector]] プロパティインスペクター
+* [[Create plugin]] プラグインの作成方法
+* [[Style Guide]] スタイルガイド
+* [[Distribution]] 配布ファイルの作成方法
+
+
