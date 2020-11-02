@@ -29,5 +29,5 @@ h2. 2. "プラグイン"が受け取るイベント
 h2. 3. "Property Inspector"が受け取るイベント
 
 |_.イベント|_.説明|
-|[[sendToPlugin]]| *plugin* が *sendToPropertyInspector* イベントを使った時に発生する。 |
+|[[sendToPropertyInspector]]| *plugin* が *sendToPropertyInspector* イベントを使った時に発生する。 |
 
