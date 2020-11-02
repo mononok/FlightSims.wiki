@@ -21,7 +21,6 @@ h3. 1. Javascriptプラグインの登録方法
         "event": inRegisterEvent,
         "uuid": inPluginUUID
     };
-
     websocket.send(JSON.stringify(json));
 };</code></pre>
 * この２つの処理を実行した後、プラグインはfunctionからイベントを受け取る。
