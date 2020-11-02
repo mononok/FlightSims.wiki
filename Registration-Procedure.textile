@@ -43,3 +43,35 @@ h3. 2. コンパイル型プラグインの登録方法
 | _info_ | Stringified json、StreamDeckアプリケーション情報とデバイス情報を含んでいる。|
 
 _info_ は [[Info parameter]]にて記述されている。
+
+h3. 3. PropertyInspectorの登録方法
+
+PropertyInspectorは、下記のJavascript関数定義を必要とする。
+<pre><code>function connectElgatoStreamDeckSocket(inPort, inPropertyInspectorUUID, inRegisterEvent, inInfo, inActionInfo)</code></pre>
+
+|_.Members|_.説明|
+|inPort|WebSocketを作成するときに使うポート番号|
+|inPropertyInspectorUUID|PropertyInspectorをStreamDeckアプリケーションに登録するための固有の識別文字|
+|inRegisterEvent|イベントタイプ、WebSocketをOpenしたあとのプラグイン登録に必須 [[registerPropertyInspector]]|
+|inInfo|アプリケーション情報についてのjsonオブジェクト。[[Info parameter]]を参照。|
+|inActionInfo|Actionについてのjsonオブジェクト。[[InActionInfo parameter]]を参照。
+
+この関数はPropertyInspectorが表示された時に呼び出され、次の処理を行う。
+* ポート番号と共にWebSocketを作る。
+<pre><code>websocket = new WebSocket("ws://localhost:" + inPort);</code></pre>
+* WebSocketがOpenすると、PropertyInspectorを登録するためのスペシャルデータを必要とする。
+<pre><code>websocket.onopen = function()
+{
+    // WebSocket is connected, register the Property Inspector
+    var json = {
+        "event": inRegisterEvent,
+        "uuid": inPropertyInspectorUUID
+    };
+    websocket.send(JSON.stringify(json));
+};</code></pre>
+* この２つの処理を実行した後、PropertyInspectorはfunctionからイベントを受け取る。
+<pre><code>websocket.onmessage = function (evt)</code></pre>
+
+_inInfo_ パラメータは [[Info parameter]]章で記述されている。
+
+
