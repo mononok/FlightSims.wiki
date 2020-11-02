@@ -1,7 +1,7 @@
 h2. 1. "プラグイン" と "Property Inspector"の両方が受け取るイベント
 
 |_.イベント|_.説明|
-|[[Events Received|#aaa]]| *getSettings()* APIを呼んだあとデータを受け取った時に発生する。|
+|[[didReceiveSettings]]| *getSettings()* APIを呼んだあとデータを受け取った時に発生する。|
 |didReceiveGlobalSettings| *getGlobalSettings()* APIを呼んだあとデータを受け取った時に発生する。|
 
 h2. 2. "プラグイン"が受け取るイベント
