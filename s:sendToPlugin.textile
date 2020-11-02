@@ -1,4 +1,4 @@
-h2. PropertyInspector が sendToPlugin イベントを使ったときに発生する。
+h2. プラグインにPayloadを送信する。
 
 <pre><code>var json = {
   "action": "com.elgato.example.action1", 
@@ -6,3 +6,11 @@ h2. PropertyInspector が sendToPlugin イベントを使ったときに発生�
   "context": opaqueValue, 
   "payload": {<json data>}
 };</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|action|アクション識別子
+|event|setState|
+|context|An opaque value identifying the instance's action.|
+|payload|jsonオブジェクト|
