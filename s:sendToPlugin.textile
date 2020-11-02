@@ -10,7 +10,9 @@ h2. プラグインにPayloadを送信する。
 h3. メンバー
 
 |_.メンバー|_.説明|
-|action|アクション識別子
-|event|setState|
-|context|An opaque value identifying the instance's action.|
+|action|action毎の識別子。Multiple Actionをサポートしているなら、どのactionが発生したか？この値を使って見分けます。|
+|event|sendToPlugin|
+|context|PropertyInspectorを識別するOpaque value。この値は [[connectElgatoStreamDeckSocket]]関数のパラメータとしてPropertyInspectorが受け取る。|
 |payload|jsonオブジェクト|
+
+プラグインは 非同期に[[r:sendToPlugin]]イベントによってPayloadを受け取る。
