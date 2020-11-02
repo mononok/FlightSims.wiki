@@ -1,0 +1,15 @@
+h2. コンピューターがSleepから起きたときに発生する。
+
+<pre><code>var json = {
+    "event": "systemDidWakeUp"
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|event|systemDidWakeUp|
+
+h3. 重要
+
+* コンピュータが起きたとき、複数の *systemDidWakeUp* イベントが発生するときがある。
+* *systemDidWakeUp* イベントが発生したとき、デバイスが存在するという保証はない。
