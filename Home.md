@@ -2,4 +2,4 @@
 * [[旧式情報]]
 
 StreamDeck for DCS
-* [[StreamDeck SDK]]
+* [[StreamDeck SDK]] の日本語化
