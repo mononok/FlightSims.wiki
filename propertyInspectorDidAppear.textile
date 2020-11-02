@@ -1,0 +1,20 @@
+h2. StreamDeckソフトウェアのPropertyInspectorが表示されたときに発生する。
+
+<pre><code>var json = {
+  "action": "com.elgato.example.action1", 
+  "event": "propertyInspectorDidAppear", 
+  "context": opaqueValue, 
+  "device": opaqueValue
+};</code></pre>
+
+h3. メンバー
+
+|_.メンバー|_.説明|
+|action|action毎の識別子。Multiple Actionをサポートしているなら、どのactionが発生したか？この値を使って見分けます。|
+|event|propertyInspectorDidAppear|
+|context|An opaque value identifying the instance's action. You will need to pass this opaque value to several APIs like the setTitle API.|
+|device|認識したデバイスの Opaque 値|
+
+---
+
+StreamDeck 4.1より使用可能。
