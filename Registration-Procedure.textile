@@ -54,7 +54,7 @@ PropertyInspectorは、下記のJavascript関数定義を必要とする。
 |inPropertyInspectorUUID|PropertyInspectorをStreamDeckアプリケーションに登録するための固有の識別文字|
 |inRegisterEvent|イベントタイプ、WebSocketをOpenしたあとのプラグイン登録に必須 [[registerPropertyInspector]]|
 |inInfo|アプリケーション情報についてのjsonオブジェクト。[[Info parameter]]を参照。|
-|inActionInfo|Actionについてのjsonオブジェクト。[[InActionInfo parameter]]を参照。
+|inActionInfo|Actionについてのjsonオブジェクト。[[InActionInfo parameter]]を参照。|
 
 この関数はPropertyInspectorが表示された時に呼び出され、次の処理を行う。
 * ポート番号と共にWebSocketを作る。
