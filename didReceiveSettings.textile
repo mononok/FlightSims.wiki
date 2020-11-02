@@ -1,0 +1,25 @@
+h2. *getSettings()* APIを呼んだあとデータを受け取った時に発生する。
+
+<pre><code>
+var json = {
+  "action": "com.elgato.example.action1", 
+  "event": "didReceiveSettings", 
+  "context": opaqueValue, 
+  "device": opaqueValue, 
+  "payload": {
+    "settings": {<json data>},
+    "coordinates": {
+      "column": 3, 
+      "row": 1
+    }, 
+    "isInMultiAction": false
+  }
+};
+</code></pre>
+
+|_.メンバー|_.説明|
+|action|固有のアクションID|
+|event|didReceiveSettings|
+|context|An opaque value identifying the instance's action.|
+|device|認識したデバイスの Opaque 値|
+|payload|jsonオブジェクト|
