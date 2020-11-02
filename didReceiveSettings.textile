@@ -33,7 +33,8 @@ h3. Payload
 |coordinates|actionが発生したとき動作するもの|
 |state|actionが複数のステートを持つとき(manifest.jsonで規定される)だけ有効なパラメータ
 0を基底にしたactionの状態変数|
-|isInMultiAction|内部的にMulti actionのとき規定する。|
+|isInMultiAction|内部的にMultipul actionのときTRUEとなる。|
+
 ---
 
 このAPIは、StreamDeck 4.1で導入された。
