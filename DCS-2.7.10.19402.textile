@@ -1,0 +1,30 @@
+h2. DCS World
+
+* (追加) ボイスチャット。予備の無線機を統合ラジオボックスに追加した。
+Voice Chat. Extra radios added to the integrated radio box.
+* (修正) 複数報告のあったクラッシュを修正した。
+Fixed issue with crash reporting in some cases.
+* (修正) APU-60-1Mに装着されたR-60Mのロシア語名称が間違っていたのを正しく直した。
+Corrected a mistake in the Russian translation of the name of R-60M on APU-60-1M.
+* (修正) ダマスカス空港のVOR-ILSを使用すると CTD(クラッシュしてデスクトップに落ちる)するのを修正した。
+Fixed CTDs when using Damascus VOR-ILS.
+
+h2. DCS: F/A-18C Hornet by Eagle Dynamics
+
+* (更新) インプットのロシア語対応を更新した。(FA-18C、全体的な一貫性の改善)
+Updated Ru localization of inputs (FA-18C, overall improvement for consistency)
+
+h2. DCS: Combined Arms by Eagle Dynamics
+
+* (修正) 戦術指揮官がAI航空機にターゲットを割り当てできなかった事を修正した。
+Tactical commander can't assign the target for AI aircraft - fixed.
+
+h2. DCS: F-14 Tomcat by Heatblur Simulations
+
+* (調整) AIM-54の終末誘導を調整した、AIM-54の全体的なパフォーマンスを著しく改善させた。
+Adjusted AIM-54 terminal guidance, significantly improving AIM-54 overall performance.
+
+h2. DCS: UH-1H Huey by Belsimtek
+
+* (修正) UH-1Hの'Weapons Employment'トレーニングミッションのメッセージが消えなかった事を修正した。
+ training mission messages don't go away - fixed.
