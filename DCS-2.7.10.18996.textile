@@ -1,0 +1,453 @@
+h2. DCS World
+* (追加) ゲーム内UI。ラジオとテキストメッセージの履歴機能を追加した。
+Ingame UI. Added Messages History function for radio messages and texts.
+* (修正) 052C HHQ-9の動作を修正した。
+Fixed 052C HHQ-9 behaviors
+* (修正) 052C HH-9の弾薬容量を修正した。
+Fixed 052C HHQ-9 ammo capacity
+* (修正) C701の射程を修正した。
+Fixed C701 range
+* (更新) C802AKのスキームを更新した。
+Updated C802AK scheme
+* (修正) 時として画面が黒く点滅する事を修正した。
+Screen flickers black in some cases - fixed
+* (修正) 時として給油機がクラッシュする事を修正した。
+Fixed crash that appeared on the air tanker in some cases.
+* (修正) 時としてATCがクラッシュする事を修正した。
+Fixed crash that appeared on ATC in some cases.
+* (修正) AI航空機が高AoAで吊り状態やスライドする事を修正した。
+Aircraft AI hangs and slides on high AoA - fixed.
+* (更新) JDAMは、受け入れられない終末針路を上書きする。
+JDAM will override unacceptable terminal heading.
+* (修正) AI航空機、護衛任務、護衛機が任務実行中に時間通りにピッチアップ、ダウンをする事を修正した。
+Aircraft AI. Escort task. Escorts punctually pitch up or down during their task - fixed.
+* (既知) サーチで距離を測ると、割り当てられたウェイポイントからの距離を無視する。
+Engage distance with search then engage task ignores the distance from waypoint task was assigned on
+* (追加) ミッションエディター。スクリプト。スモークストップトリガーエフェクトを追加した。
+ME. Scripting. Added Trigger Effect Smoke Stop.
+* (修正) A-10C、F-16C LMFCD + Camera + RMFCD - F1ビュー以外で画面が固まる事を修正した。
+A-10C, F-16C LMFCD + Camera + RMFCD - Displays freeze if not in F1 view - fixed.
+* (修正) AI航空機は、ミサイルを搭載した航空機からの脅威を受けたときだけフレアを焚く。
+Aircraft AI now only pop flares when threatened by planes able to carry missiles.
+* (追加) AI航空機に、C-47輸送機を追加した。
+Aircraft AI. Added C-47 cargo plane.
+* (追加) AFACタスク。AFAK任務を受けたAI航空機はマーカーだけでなく、搭載兵器でターゲットを攻撃できるようになった。
+AFAC task. AI aircraft with an AFAK mission will now be able to attack targets with combat weapons, not only markers.
+* (追加) MQ-1プレデターにCAS任務を追加した。
+Added CAS task for MQ-1 Predator.
+* (追加) MP。P-51、TF-51のカウルフラップのアニメーションを追加した。
+MP. P-51, TF-51. Added animation of cowls of coolant system on the clients.
+* (修正) AIウイングマンが、フライトリーダーのフォーメーションライトのステータスを引き継いでいなかった事を修正した(航空機のみ)。
+AI wingmen don't copy flight leader Formation lights status (planes only) - fixed.
+* (修正) AIヘリコプター。飛行中に衝突したり、機動飛行中に墜落したりするいくつかのバグを修正した。
+Helicopter AI. Fixed some bugs leads to helicopter AIs hitting the ground during maneuvering and colliding during flight.
+* (修正) AI航空機。大型機は1回の飛行で最大4機まで設定できるようになった。
+Aircraft AI. Heavy aircraft can now be set in one flight up to 4.
+* (修正) AI航空機。WW2編隊のB-17がワープしたりフォーメーションが崩れたりするのを修正した。
+Aircraft AI. B-17 in WW2 formation - warping and losing formation positions - fixed.
+* (修正) AI航空機。方向が設定されていると、急降下爆撃しなかった事を修正した。
+Aircraft AI. Aircraft Won't Dive Bomb when direction set - fixed.
+* (修正) AI航空機。F-16は、給油機が旋回している間は給油できなかった事を修正した。
+Aircraft AI. F-16 cannot refuel whenever the tanker is turning - fixed.
+* (修正) AIヘリコプターが、船からカーゴをつり上げられなかった事を修正した。
+Helicopter AIs are unable to lift cargos from ships - fixed.
+* (更新) ソニックブームの効果音を更新した(中距離を追加)。
+Sound update for sonic boom (medium distant added).
+* (追加) Kh-31ミサイル。現実的なラムジェットモデルとフライトデータを追加した。
+Kh-31 missile. Added realistic ramjet model and flight data.
+* (更新) AI航空機。AIは最大射程でAGM-62を使用しなかった事を修正した。
+AI aircraft. AI does not use AGM-62 at max range - fixed.
+* (修正) AI航空機。CAS任務を受けたAI航空機が要求した投弾数に従わない事を修正した。
+AI aircraft. AI aircraft with CAS task do not follow the desired ammo quantity release - fixed.
+* (修正) AI航空機A-20Gに対艦任務を追加した。
+AI A-20G added Anti-ship strike task.
+* (修正) AI航空機。JSOWをF-16から発射するとスタックする事を修正した。
+AI aircraft. JSOW gets stuck when launched from F-16 - fixed.
+* (追加) AI航空機。AIのAV-8Bハリアー離陸問題。重いハリアーは調整され、短距離離陸が実装された。
+AI aircraft. AV-8B Harrier AI takeoff issues - heavy harrier tuned, short take off procedure implemented.
+* (追加) VR(仮想現実)。フリーカメラモードを追加した。
+VR. Added free cam mode.
+* (追加) リソースマネージャ。より意味のある物資移送メッセージを追加した。
+Resource manager. More meaningful warehouse transfer messages added.
+* (修正) ボイスチャット。無線機。HOT MICがオンのままコックピットを変えたとき、正しくラジオオプションを初期化する。
+Voice chat. Radio. Correctly reset radio options when changing the cockpit with HOT MIC is On.
+* (追加) ボイスチャット。無線機。サーバーに追加無線機を使用できるようにする設定を追加した。
+Voice chat. Radio. Added setting to allow using extra radios on a server
+
+h2. DCS F-16C Viper by Eagle Dynamics
+
+* (追加) DTOS爆撃モードを追加した。
+Added DTOS Bombing Mode
+* (追加) ALQ-184 ECMロングポッドを追加した。
+Added ALQ-184 Long Pod
+* (修正) コックピットでのクラッシュを修正した。
+Fixed: Crash on cockpit:
+* (修正) マークポイントFCRモード
+Fixed: Markpoint FCR Mode
+* (修正) A-GからDGFTオーバーライドに切り替え、切り戻りした後、AGレーダースケールの矢印が消える事を修正した。
+Fixed: AG radar scale arrows disappear after switching from A-G to DGFT override and back
+* (修正) 翼がもげても、翼内タンクに燃料が積まれている事を修正した。
+Fixed: Wing tanks contain fuel even with wings ripped off
+* (修正) RWS SAMでバグしたA-AターゲットがHSD上に表示されない事を修正した。
+Fixed: A-A targets bugged in RWS SAM don't appear on the HSD
+* (修正) 入力を追加した、ECMポッドコントロールパネル上のクリッカブルヒントを修正した。
+Added input, corrected clickable hints for ECM Pod control panel
+* (修正) マークポイントモードでのTDCが壊れていた事を修正した。
+Fixed: TDC in Mark point mode can be broken
+* (修正) 最後のMAVを発射後、MAVキーホールがターゲットに残っている事を修正した。
+Fixed: MAV Keyhole remains on target after last MAV has been fired
+* (修正) TGPモードのマークポイント
+Fixed: Markpoint TGP Mode
+* (修正) NAVにHMCSマークポイント表示が無い事を修正した。
+Fixed: HMCS markpoint indication missed in NAV
+* (修正) TMS右でHADターゲットを循環させると、SEAD DEDページが閉じる事を修正した。
+Fixed: SEAD DED page closes when TMS right to cycle HAD targets
+* (修正) ACMスリューモード高度エラー
+Fixed: ACM Slew Mode Elevation Error
+* (修正) CMDS SEMI/AUTOは消耗品がビンゴ量のとき、手動ディスペンスを禁止していた事を修正した。
+Fixed: CMDS SEMI/AUTO inhibits manual dispensing (incl. slap switch) when expendable is in bingo quantity
+* (修正) SOIを切り替えてもレーダーポインターが動き続ける事を修正した。
+Fixed: Radar pointer keeps moving on SOI switch
+
+h2. DCS F/A-18C Hornet by Eagle Dynamics
+
+* (追加) ランチバーのスイッチに分離機能を追加した。
+Added a separate function for the switch of Launch Bar
+* (修正) MAV アンデジグネイト
+Fixed: Mav undesignate
+* (修正) NVGをつけてオートスタートができなかった事を修正した。
+Fixed: No autostart possible with NVGs
+* (修正) GRIDの入力でデータリンクチャンネルが変更されていた事を修正した。
+Fixed: GRID Entry changes data link channel
+* (修正) 3Dの折りたたみ翼のビール缶が無かった事を修正した。
+Fixed: 3D Wing fold Beercans Missing
+* (修正) PBモードのHARMのTGT数値が、選択していたDL(データリンク)チャンネルに適用されていた事を修正した。
+Fixed: HARMs in PB mode have their TGT numerical value applied to the selected DL channel
+* (修正) GBUのレーザーコードを変えると、D/L周波数も変わっていた事を修正した。
+Fixed:Changing laser code for GBU also changes D/L frequency
+* (修正) Fixed: GPS Weapons delivery data entry training mission
+* (修正) 特に理由も無しにユーザー作成ミッションでフライトモデルエラーが発生する事を修正した。
+Fixed: User mission creates flight model error for no apparent reason
+* (修正) マニュアル279ページ。TACページ、“HARM DSPLY”の凡例がプッシュボタンXの下に表示されていた事を修正した。
+Fixed: Manual page 279 - On the TAC page, the “HARM DSPLY” legend is displayed below pushbutton X
+
+h2. DCS Mi-24P Hind by Eagle Dynamics
+
+* (改善) ローターオン。最高速度、距離に関連する効果音。
+Improvement: further sound improvement including rotor sound and max speed and distance related sounds.
+* (追加) ASP-17V Sight, DC Panel, AC Panel, IFF transponder and MC-61 categoriesに新しいキーマッピングを追加した。
+Added: New keybind mappings in ASP-17V Sight, DC Panel, AC Panel, IFF transponder and MC-61 categories.
+* (修正) Fixed: Collective automatic snap moving in certain modes (https://forums.eagle.ru/topic/289035-collective-problem).
+* (修正) 赤いパネルライトノブが点灯しない事を修正した。
+Fixed: Red panel light knobs line not illuminated (https://forums.eagle.ru/topic/286385-light-intensity-knobs-on-the-right-instrument-panel-are-not-illuminated-and-rain-drops-are-way-oversized).
+
+h2. DCS: AJS-37 Viggen by Heatblur Simulations
+
+* (変更) VoIPでのFR24送信出力を3Wに変更した。
+FR24 transmit power changed to 3W in VoIP.
+* (修正) 周波数x99に設定したときの、FR22周波数表示を修正した。
+Fixed FR22 frequency display when set at x99 frequency.
+* (修正) 地上要員はキャノピーを閉じた状態でも聞き取ります。
+Ground crew is now heard with a closed canopy.
+* (修正) トゥブレーキでパーキングブレーキを外したとき音が出ない事を修正した。
+Fixed no sound when disengaging the parking brake via toe brake.
+* (修正) ミッションデータは新しいデータをロードする前にクリアされる。
+Mission data will be cleared before loading new data.
+* (修正) カウンターメージャーのバインドを修正した。
+Fixed countermeasure bindings.
+* (修正) 投棄後のキャノピーステータスが更新されるように修正した。
+Canopy state is now updated in the cockpit after being jettisoned.
+* (改善) AKAN照準精度を向上した。
+Improved AKAN gunsight accuracy.
+* (修正) コールドスタートでもニーボードを設定できるようにし、武器選択ノブのホットキーとの競合を避けるためホットキーを変更した。
+Allowed kneeboard settings to be used on cold start and changed their hotkeys slightly to avoid conflict with weapon selection knob hotkeys.
+* (修正) カートリッジ交換時にLSポイントが再配置されない事を修正した。
+Fixed LS points not repopulating on cartridge change.
+
+h2. DCS: F-14 Tomcat by Heatblur Simulations
+
+* (調整) AIM-54 FMデータとCFDリサーチをより密接に相関するようにした。
+Adjusted AIM-54 FM data to more closely correlate with CFD research.
+* (修正) AIM-54のロフト定義を修正した、AIはAIM-54をロフトする。
+Fixed lofting definitions for AIM-54, AI should now loft AIM-54’s.
+* (追加) USSフォレスタル、LSOプラットフォームにコリジョンボックスを追加し、クルーとオブジェクト配置を可能にした。
+USS Forrestal: Added collision box to LSO platform, allowing placement of crew and objects.
+* (修正) ジェスター君のA2Gサブメニュー内Ripple QuantityのTYPOを修正した。
+Fixed JESTER menu typo in Ripple Quantity in the A2G submenu.
+* (修正) ジェスター君はマップマーカーから追加したウェイポイントの高度を設定するように修正した。
+JESTER now sets waypoint altitude for waypoints added from map markers.
+* (修正) F-14B RPMゲージのちらつきを修正した。
+Fixed F-14B RPM Gauge flickering.
+* (改善) Improved instances of MP spawn on carriers causing wing damage to neighboring spawns. Some cases persist.
+* (修正) ラジオメニューが開いている時、UHF1/2のマイクボタン押下がVoIPのPTTとして認識されない事を修正した。
+Fixed Mic Button UHF1/2 presses not being recognized as PTT for VOIP if the radio menu is open.
+* (修正) VF-41のLiveryフォルダー構造を修正した。
+Fixed VF-41 livery folder structure.
+* (改善) VF-32 Swordsmen AB200のLivery(Yae Sakura作ありがとう！)
+Updated VF-32 Swordsmen AB200 livery by Yae Sakura (thank you!).
+* (追加) Added VF-14 Tophatters liveries AB100, AJ200 and AJ201 by Ben_Der (thank you!).
+
+h2. DCS: JF-17 by Deka Ironwork Simulations
+
+* (新規) New: require engine cold crank before another start after an engine shutdown, otherwise the engine start could fail
+* (追加) Added: HSD shows SPJ jam coverage (RWR symbols of being jammed objects will have an underline)
+* (追加) Added: inlet cover and lander in cold ramp condition (contact ground crew to remove them before flight!)
+* (追加) Added: WinWing F-16 HOTAS devices binding
+* (修正) Fixed: AG radar TDC drifts when aircraft has bank angle
+* (修正) Fixed: AA radar jamming target render bug
+* (修正) Fixed: C701 WHOT/BHOT gain/level cannot be remembered
+* (更新) Updated: EWS database
+
+h2. DCS: MiG-21bis by Magnitude 3
+
+* (調整) 作動していないエンジンでの油圧ブリードオフ率
+Adjusted hydraulic pressure bleed off rate with an inoperative engine.
+* (修正) コックピット内で聞こえるパチパチ音を修正した。
+Fixed sound crackling heard inside the cockpit.
+
+h2. DCS: C-101 Aviojet by AvioDev
+
+* (修正) 飛行機が墜落し、ミッションが再開された後の破損したCoG計算を修正しました。
+Fixed corrupted CoG computations after the airplane crashes and then the mission is restarted.
+* (修正) 起動マクロシーケンスluaのマイナーな修正。
+Minor fix in startup macro sequence lua.
+* (修正) ロシア語のローカリゼーションのマイナーな修正。
+Minor fix in Russian localization.
+
+h2. DCS AV-8B N/A by RAZBAM Simulations
+
+* (修正) WPTオフセットは常に真方位を使用していた事を修正した。
+WPT Offset using true bearing all the time.
+* (修正) EHSD DATA page: TDCでのスリューはAC方位と相対していた事を修正した。
+EHSD DATA page: slewing with the TDC is relative to AC heading.
+* (修正) EHSD COURSE Delta errorの計算が間違っていた事を修正した。
+EHSD COURSE Delta error is miscalculated.
+* (修正) 一発目を撃ったのち二発目のIRMVが発射できない事を修正した。
+Cannot fire a second IRMV after the first launch.
+* (修正) CAS Pager: CASブリーフを修正するときに、エンターキーを押しても次の行に移動しない事を修正した。
+CAS Pager: Pressing “ENT” key does not move to the next line when editing a CAS brief.
+* (修正) CAS Page: UTMを使用するとL/L座標が表示される事を修正した。
+CAS Page: L/L coordinates are displayed when using UTM.
+
+* (更新) CAS Page: T0をターゲッティングに“使用”する事が可能になった。注：T0はJDAMのターゲッティングには“絶対に”使用できない。
+CAS Page: Now it is possible to “USE” T0 for targeting. Note: T0 is not available for “Absolute” JDAM targeting.
+
+キャンペーン:
+* (更新) 全キャンペーンミッションのbort番号
+FIXED: bort numbers in all campaign missions
+* (修正) M05でのAIタキシング問題を修正した。
+FIXED: problem with AI taxiing in M05
+
+追加:
+
+* (追加) EHSD DATA page: ACモード時のPP UTM座標表示
+EHSD DATA page: Display PP UTM coordinate when in AC mode.
+
+h2. DCS M-2000C by RAZBAM Simulations
+
+* (修正) AP Flight path hold issues (blocked star)
+* (修正) Canopy model not breaking from outside
+* (修正) Issue with kneeboard binds
+* (修正) TACAN X/Y bind
+* (修正) crash at game start with non ASCII saved games path
+* (修正) Replay issue
+* (修正) Engine RPM stuck for 5 seconds after touchdown (preventing quick go around)
+
+* (改善) Small delay for reconnecting with neutral stick after releasing AP standby
+* (改善) AP ALT mode (gains, lights, gong, reengage logic)
+* (改善) Clock needle movement
+* (改善) VTH and VTB accuracy during cold start
+* (改善) S530D low range behavior
+
+* (更新) Autopilot (gains and logic)
+* (更新) AP Autotrim reworked and more reliable
+* (更新) AP Realistic roll law in course rejoin mode
+* (更新) AP ALT AFF mode standbys until capture
+* (更新) AP ALT AFF mode has no condition on flight path angle
+* (更新) AP ALT AFF mode cannot be engaged with 0 set altitude
+* (更新) AP ALT AFF mode more aggressive to capture altitude
+* (更新) Rework of IDN(HSI) look and mechanics
+* (更新) INS alignment sequence impacts instruments
+
+コクピットモデル:
+
+* (追加) Added symbols to NDI Flags
+* (変更) Changed the NDI needle texture pattern
+* (変更) Changed the rotational axis of the Flags
+* (変更) Changed the VAD Knobs orientation 180 degrees
+* (変更) Changed the Mode Selector Knob rotation axis to the correct direction and alignment.
+
+キャンペーン:
+* (追加) ADDED: Mission 07, additional prompt with coordinates
+* (修正) FIXED: Mission 08, AWACS blocking the taxiway
+
+追加:
+
+* (追加) AP Roll angle can be overriden during an AP course rejoin
+* (追加) AP Course mode can make more than 180 degrees turns
+* (追加) AP Course change will not reverse turn if done from turn hold mode
+* (追加) AP APP LOC mode can compensate small CP errors
+* (追加) AP APP mode more efficient for capturing LOC and GLIDE
+* (追加) More aggressive autopilot turns
+* (追加) Gong when crossing selected altitude +1000ft and -300ft even with AP off
+* (追加) TPC/TPL tests move the control surfaces
+* (追加) AP test light sequence
+* (追加) Encoder style binds for interior lights
+* (追加) Sel Jet guard/toggle combo bind
+* (追加) Thumbwheels selectors can be changed with mouse wheel
+* (追加) INS alignment waypoint read happens 36s after pressing VAL
+
+h2. DCS MiG-19P by RAZBAM Simulations
+
+* (追加) Pump Tanks 1, 2, 3 & 4 Switches
+* (追加) Cockpit Heating Switch
+* (追加) Anti-Skid Brake System switch
+* (追加) Engine Starter System switch
+* (追加) Fire Extinguisher Power switch
+* (追加) Left and Right Oil Cutoff Switches
+* (追加) Left and Right Afterburner Cuttoff Switches
+* (追加) Fuel Tank 2, 3, 4 Light Test Button
+* (追加) Engine Fire Lamp Test Button
+* (追加) Left and Right Engine Fuel Cutoff Covers and Buttons
+* (追加) Fire Extinguisher Activation Cover and Button
+* (追加) TP-19 Braking Parachute Jettison Cover and Button
+* (追加) Left and Right Engine Start Covers and Buttons
+* (追加) Left and Right Engine Air Start Covers and Buttons
+* (追加) ARU-2V Auto/Manual Mode Selector
+* (追加) Long and Short Arm Manual Mode Selector
+* (追加) Warning Button (Just nosewards of the parachute jettison cover)
+* (追加) Rocket Counter Night/Day Switch
+* (追加) TP-156 Pitot Tube Selector
+* (追加) Canopy Front Anti-Freeze Button
+* (追加) Canopy Pressurization Switch
+* (追加) Canopy Lock Lever Left or Right
+* (追加) Right Side Flood Light
+* (追加) Canopy Emergency Jettison
+* (追加) RUFO-45 Left and Right Side Control Knobs
+* (追加) Cockpit Pressurization Lever
+* (追加) SRO-2 IFF Self Destruct Cover and Button
+* (追加) SRO-2 IFF Power Switch Cover and Switch
+* (追加) Cockpit Ventilation Open/Close Switch
+
+h2. DCS A-10C II Tank Killer by Eagle Dynamics
+
+今まで無かったキーバインド - Scorpion HMCS Power、下記のコマンドを追加した。
+Missing Key Bind - Scorpion HMCS Power' Added the following commands:
+
+* ジョイスティック
+Joystick
+
+** ON/OFF toggle command
+** ON, OFF, BAT positions commands
+** ON<>OFF and BAT<>OFF switching commands
+
+*キーボード
+Keyboard
+
+** ON/OFF toggle command
+
+h2. DCS Black Shark by Eagle Dynamics
+
+* (修正) Laser designator can't be repaired / checked and maintained by ground crew - fixed.
+
+h2. DCS Mosquito FB VI by Eagle Dynamics
+
+* (改善) Improvements to the Mosquito 3D model
+* (修正) Fixed paint leak in nacelle.
+* (追加) Added safety vents for cooling system.
+* (修正) Exhaust stacks are modified
+* (改善) Improvements to input
+* (修正) Reworked keyboard-driven brake handle movement to match that of the Spitfire
+* (修正) Reduced tail trim wheel button-driven sensitivity threefold
+
+h2. DCS The Channel Map
+
+* (修正) Fixed issue with Mission Generator, "create fast mission" - working now
+
+h2. Campaigns
+
+h3. DCS: F-5E Black Sea Resolve '79 Campaign by SorelRo:
+
+* (修正) Mission 8. AI flights tweaked.
+
+h3. P-51D: The Blue Nosed Bastards of Bodney Campaign by Reflected Simulations:
+
+* (追加) C-47 Added.
+
+h3. Spitfire IX The Big Show Campaign by Reflected Simulations:
+
+* (追加) C-47 Added.
+
+h3. DCS: Fw 190 A-8 Horrido! Campaign by Reflected Simulations:
+
+* (修正) Bomber formation fixes.
+* (追加) C-47 Added.
+
+h3. Bf 109 K-4 Jagdflieger Campaign by Reflected Simulations:
+
+* (修正) Bomber formation fixes.
+* (追加) C-47 Added.
+
+h3. DCS: UH-1H Paradise Lost Campaign by Reflected Simulations:
+
+* (修正) Typos fixed in mission 1 & documentation.
+* (修正) Yellow bus removed from near the flight line.
+* (修正) Added an in flight guide pdf.
+* (修正) FM homing should work during the entire long count in Mission 6.
+
+h3. DCS: F-14A Zone 5 Campaign by Reflected Simulations:
+
+* (追加) Added a brand new Exposure mission with PDF.
+* (修正) Stock ATC disabled to avoid bugs.
+* (修正) f-4e Skin folder name fixed.
+
+h3. DCS: F-16C Red Flag 21-1 Campaign by Bunyap:
+
+* (追加) Added new ECM and HTS pods to player loadouts.
+
+h3. F-15C The Georgian War Сampaign by Baltic Dragon:
+
+* (修正) Mission 2: Fixed false ROE violation
+* (修正) Mission 9, 11: Updated position of ground units blocking AI taxi routes
+
+h3. The Enemy Within 3.0 Campaign by Baltic Dragon:
+
+* (修正) Mission 13: fixed issue with Uzi orbiting and shooting at the hangar instead of landing.
+
+h3. M-2000C Red Flag Campaign by Baltic Dragon:
+
+* (修正) Mission 05: fixed issue with wingman not taxiing behind the player.
+
+h3. DCS: A-10C Iron Flag Part I Campaign by Baltic Dragon:
+
+* (修正) Horizontal changes: Set Nellis ATC to "silent" in all the missions which should fix the issue with AI failing to take off behind the player. Added UHF radio presets to mission 2-10.
+* (修正) Mission 01: Made startup instructions optional. Moved using radio presets from M06 to M01. Fixed the issue with players not getting the shut down part.
+* (修正) Mission 02: Startup messages made more clear for the player. Updated ATC VOs. Updated wrong Biff's VO (HSI is "Horizontal Situation Indicator" and not "Horizontal Selection Indicator").
+* (修正) Mission 03: Updated messages for landing at Tonopah to make things more clear for the player.
+* (修正) Mission 05: Updated trigger checking player's formation during fly-over (should be easier to get 100 points now).
+* (修正) Mission 06: Added Mormon Mesa Departure to the kneeboard.
+* (修正) Mission 07: Added location of MOAPA to the kneeboard. Added additional checklists / references to the kneeboard.
+* (修正) Mission 08: Added additional checklists / references to the kneeboard.
+* (修正) Mission 09: Updated voiceovers about Mask Zone question. Fixed possible bug where mission gets stuck after TGP discussion. Added additional checklists / references to the kneeboard.
+* (修正) Mission 10: Added additional checklists / references to the kneeboard.
+
+h3. F/A-18C Serpent’s Head 2 Campaign by Badger633:
+
+* (修正) Mission 3. Winds updated, Kneeboard for Arco frequency corrected to 318, Tanker now in Racecourse pattern in case of slow plug.
+
+h3. F/A-18C Rise of the Persian Lion campaign by Badger633:
+
+* (修正) Mission 1. Kneeboard updated to make the requirement for low fly past clearer.
+* (修正) Mission 11. Ref to 410 corrected to 420
+* (修正) Mission 13. Mission fail added if enemy Helos not stopped.
+
+h3. DCS: A-10C Operation Persian Freedom Campaign by Ground Pounder Sims:
+
+* (修正) Mission 12. Fixed bug where Davy fails to stop attacking targets near mission end.
+* (修正) Mission 14. Altered engagement on task 1 to compensate for AI ground troops accuracy improvement, Fixed rare bug that allowed third JTAC task to enter a continual loop.
+* (修正) Mission 15. Fixed bug that allowed Davy to get shot down, Removed exploding tree from Archangel LZ, Tweaked JTAC cleared hot condition.
+
+h3. DCS: UH-1H Worlds Apart - Spring 2025 Campaign by Low-Level-Heaven Mission Development
+
+* (修正) Mission 5-1 Problem with convoy at the beginning of the mission solved  
+* (修正) Mission 7 A-10 AI is doing their job now. 
