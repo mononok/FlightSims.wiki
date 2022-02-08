@@ -348,7 +348,8 @@ Keyboard
 
 h2. DCS Black Shark by Eagle Dynamics
 
-* (修正) Laser designator can't be repaired / checked and maintained by ground crew - fixed.
+* (修正) レーザーデジグネータを、地上要員は修理/確認/保守できていなかった事を修正した。
+_Laser designator can't be repaired / checked and maintained by ground crew - fixed._
 
 h2. DCS Mosquito FB VI by Eagle Dynamics
 
