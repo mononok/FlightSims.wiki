@@ -10,47 +10,48 @@ _Added: ZBD04/ZTZ96/HQ7/PLZ05 new FLIR texture_
 * ボイスチャットウインドウの開閉をジョイスティックボタンに割り当てた
 _The trigger to turn on/off the Voice Chat window can be mapped to joystick buttons_
 * Voice Chat: added new server to support rooms/radio talks in problematic networks
-Voice Chat: added master volume control for rooms and the radio. Can be changed in the Voice Chat window -> Options
-Fixed DX11 render error when set S-300 SR unit.
-Smoke / fire for submerged units can still be seen above the water - fixed.
-Aircraft requiring a ground team cannot start when using invisible FARP - fixed.
-PAI Does not Engage Ships with Kh-31A - fixed.
-Added 'iCommandPlaneRefuelingReadyPreContact' command to input files of the following aircraft: A-10C, A-10C II, A-10A, F-15C, Su-33, F/A-18C, F-16C.
-Inconsistent A/A TACAN behavior fixed. Tankers in old missions now get correct TACAN frequency at the beacon creation.
-LUU-2B flares descend faster than they should (20 ft/s in-sim vs 8.3 ft/s per datasheet) - corrected.
-Crash on mission start with an exploded unit - fixed.
-Invisible FARP will not be a target for AI aircraft.
-OFAB-100 Jupiter bomb. Corrected the designation to "HD".
-AAR: S-3 offloads too much fuel to F-14 - fixed.
-AI wingman keeps repeating '2, RTB' - fixed.
-AI Fighters will not engage helicopters with missiles - fixed.
-AI Kuznetsov 2017, Seawise Giant, Handy Wind have no RCS set. RCS value added.
-GUI. Сan't choose player in muticrew menu if the radio widget is open - fixed.
-GUI. Incorrect data on the number of units in debriefing. fix visible window - fixed.
-SA-5. S-200 launcher missing texture added.
-AI Air Defence. Some air defense units ignore the Interception Range setting - fixed.
-Smoke effect. Multicolored smoke particles in the sky were eliminated.
-Weapons. AGM-154. Improved MP sync.
-ME. Allow text name for trigger flags.
-ME. Mission editor does not read Transportable boolean when opening .miz file - fixed.
-Neutral coalition button missing from “Choice of coalition” list - fixed.
-MP Text chat. Added the ID [Allies] / [All] in text messages in chat.
-AI vehicles. No longer orient themselves to fire for fire at point task and no route - fixed.
-Helicopters incorrectly placed on Seawise Giant ship - corrected.
-AI aircraft do not wait for Player Lead to taxi - fixed.
-AI aircraft wingman, on taxi/takeoff will pass or crash into lead in some scenarios - fixed
-AI aircraft. Wingmans don't take off after the player from CVN deck - fixed.
-AI Kuznetsov. Player with wingmen are not given permission to take off - fixed.
-AI aircraft. Unable to ripple laser guided bombs on same target - fixed.
-AI helicopters. Helicopter wingman 4 collided with wingman 3 after cover command received - fixed.
-AI Aircraft. Improved low level abilities, they can fly in formation around 100 feet now.
-Weather effects. Sometimes the rain/snow moves horizontal at full speed, even though there is very little - fixed.
-Zuni rocket. Corrected parameters to reflect those of the rocket that's used as a visual model. Corrected warhead data. Updated drag values.
-Weapons. Kh-65 missile. Corrected flight params and autopilot.
-Weapons. AIM-9B (GAR-8) performance correction.
-Graphics. When a helicopter is off the screen (or about to get off the screen), its shadow becomes motionless: rotors are static - fixed.
-ME. Tornado GR4 and IDS weapon stations overlap - corrected.
-ME. BL-755 bomb is absent from Tornado GR4’s payload inventory - restored.
+* Voice Chat: added master volume control for rooms and the radio. Can be changed in the Voice Chat window -> Options
+* Fixed DX11 render error when set S-300 SR unit.
+* Smoke / fire for submerged units can still be seen above the water - fixed.
+* (修正) 地上クルーを必要とする航空機が不可視FARPから始動できない。
+_Aircraft requiring a ground team cannot start when using invisible FARP - fixed._
+* PAI Does not Engage Ships with Kh-31A - fixed.
+* Added 'iCommandPlaneRefuelingReadyPreContact' command to input files of the following aircraft: A-10C, A-10C II, A-10A, F-15C, Su-33, F/A-18C, F-16C.
+* Inconsistent A/A TACAN behavior fixed. Tankers in old missions now get correct TACAN frequency at the beacon creation.
+* LUU-2B flares descend faster than they should (20 ft/s in-sim vs 8.3 ft/s per datasheet) - corrected.
+* Crash on mission start with an exploded unit - fixed.
+* Invisible FARP will not be a target for AI aircraft.
+* OFAB-100 Jupiter bomb. Corrected the designation to "HD".
+* AAR: S-3 offloads too much fuel to F-14 - fixed.
+* AI wingman keeps repeating '2, RTB' - fixed.
+* AI Fighters will not engage helicopters with missiles - fixed.
+* AI Kuznetsov 2017, Seawise Giant, Handy Wind have no RCS set. RCS value added.
+* GUI. Сan't choose player in muticrew menu if the radio widget is open - fixed.
+* GUI. Incorrect data on the number of units in debriefing. fix visible window - fixed.
+* SA-5. S-200 launcher missing texture added.
+* AI Air Defence. Some air defense units ignore the Interception Range setting - fixed.
+* Smoke effect. Multicolored smoke particles in the sky were eliminated.
+* Weapons. AGM-154. Improved MP sync.
+* ME. Allow text name for trigger flags.
+* ME. Mission editor does not read Transportable boolean when opening .miz file - fixed.
+* Neutral coalition button missing from “Choice of coalition” list - fixed.
+* MP Text chat. Added the ID [Allies] / [All] in text messages in chat.
+* AI vehicles. No longer orient themselves to fire for fire at point task and no route - fixed.
+* Helicopters incorrectly placed on Seawise Giant ship - corrected.
+* AI aircraft do not wait for Player Lead to taxi - fixed.
+* AI aircraft wingman, on taxi/takeoff will pass or crash into lead in some scenarios - fixed
+* AI aircraft. Wingmans don't take off after the player from CVN deck - fixed.
+* AI Kuznetsov. Player with wingmen are not given permission to take off - fixed.
+* AI aircraft. Unable to ripple laser guided bombs on same target - fixed.
+* AI helicopters. Helicopter wingman 4 collided with wingman 3 after cover command received - fixed.
+* AI Aircraft. Improved low level abilities, they can fly in formation around 100 feet now.
+* Weather effects. Sometimes the rain/snow moves horizontal at full speed, even though there is very little - fixed.
+* Zuni rocket. Corrected parameters to reflect those of the rocket that's used as a visual model. Corrected warhead data. Updated drag values.
+* Weapons. Kh-65 missile. Corrected flight params and autopilot.
+* Weapons. AIM-9B (GAR-8) performance correction.
+* Graphics. When a helicopter is off the screen (or about to get off the screen), its shadow becomes motionless: rotors are static - fixed.
+* ME. Tornado GR4 and IDS weapon stations overlap - corrected.
+* ME. BL-755 bomb is absent from Tornado GR4’s payload inventory - restored.
 ATC. If a Caucasus mission was played beforehand in the same game session, ATC will keep using Caucasus airfields names - fixed.
 AI aircraft. F-16 can fail to attack ground forces with Mk-84 bomb - fixed.
 Scripting. Added setSpeed and setAltitude to Controller class.
