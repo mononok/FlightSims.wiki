@@ -77,6 +77,10 @@ C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python310\python.exe midi2vjoy
 h3. 設定
 
 * DDJ-400 - この機器が話すMIDIメッセージのドキュメントが必要です。ダウンロードは "こちら(PDFファイル)":https://www.pioneerdj.com/-/media/pioneerdj/software-info/controller/ddj-400/ddj-400_midi_message_list_j1.pdf
+
 h2. Special thanks to
 
 "参照元はこちら、 How to use MIDI controller as input":https://forum.falcon-bms.com/topic/23056/how-to-use-midi-controller-as-input?lang=ja
+
+"Links":https://forum.il2sturmovik.com/topic/76764-midi-device-as-game-controller-control-layout-switching-on-the-fly/
+
