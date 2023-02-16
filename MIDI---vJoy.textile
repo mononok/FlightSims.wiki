@@ -82,5 +82,5 @@ h2. Special thanks to
 
 "参照元はこちら、 How to use MIDI controller as input":https://forum.falcon-bms.com/topic/23056/how-to-use-midi-controller-as-input?lang=ja
 
-"Links":https://forum.il2sturmovik.com/topic/76764-midi-device-as-game-controller-control-layout-switching-on-the-fly/
+"Links MIDI device as game controller + control layout switching on the fly":https://forum.il2sturmovik.com/topic/76764-midi-device-as-game-controller-control-layout-switching-on-the-fly/
 
