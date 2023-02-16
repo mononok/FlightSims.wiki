@@ -1,0 +1,79 @@
+h2. MIDI機器をジョイスティック等のコントロールデバイスとして使うためのノート
+
+今手元に "PIONEER DDJ-400":https://www.pioneerdj.com/ja-jp/product/controller/ddj-400/black/overview/ がありまして
+この多数あるボリューム、スイッチを、そのままDCSでのアナログ軸として使うために調査しました。
+
+h3. 必要な物
+
+* MIDI機器
+* vJoy - 仮想ジョイスティックドライバー、ダウンロードは "こちら(sourceforge)":https://sourceforge.net/projects/vjoystick/
+* python - 開発言語、midi2vjoyがpythonを使って書かれているため必要で、ダウンロードは "こちら(python-3.10.5)":https://www.python.org/ftp/python/3.10.5/python-3.10.5-amd64.exe
+Microsoft storeからインストールすると失敗するので必ずここのインストーラーを使います。
+* midi2vjoy - MIDI機器からの信号をvjoyに橋渡しするプログラム、ダウンロードは "こちら(github c0redumb/midi2vjoy)":https://github.com/c0redumb/midi2vjoy
+midi2vjoy-master.zipファイルをダウンロードします。
+
+h3. インストール
+
+h4. vJoy
+
+インストーラーが付属しているので、それを実行するだけ。
+
+h4. python
+
+これもインストーラーが付属しているので、それを実行しますが、インストール先がデフォルトで
+
+<pre><code>
+C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python310\python.exe
+</code></pre>
+ちょっと特殊な所に配置されます。
+次に pygameをインストールするために、次のコマンドを *Windows PowerShell* 上で入力します。
+<pre><code>
+C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python310\python.exe -m pip install pygame
+</code></pre>
+
+h4. midi2vjoy
+
+ZIPをどこか適当な所[UACに引っかからない所]に解凍します。すると、このような階層構造になると思います。
+
+<pre><code>
+ midi2vjoy-master
+   +- midi2vjoy
+   +- readme_images
+   + .gitattributes
+   + LICENSE
+   + README.md
+   + setup.py
+</code></pre>
+
+*Windows PowerShell* 上で操作します。midi2vjoy-master階層で、下記のコマンドを入力してインストールします。
+<pre><code>
+C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python310\python.exe setup.py install
+</code></pre>
+
+インストールに成功すると、下記の階層のようになります。
+<pre><code>
+ midi2vjoy-master
+   +- build
+   +- dist
+   +- midi2vjoy
+       + midi2vjoy.py
+   +- midi2vjoy.egg-info
+   +- readme_images
+   + .gitattributes
+   + LICENSE
+   + README.md
+   + setup.py
+</code></pre>
+
+h3. 実行
+
+* vjoy - vJoyConf.exeを実行します、現在値確認には JoyMonitor.exe を使います。
+* midi2vjoy - *Windows PowerShell* 上で下記コマンドを実行します。
+<pre><code>
+cd midi2vjoy-master\midi2vjoy
+C:\Users\%USERNAME%\AppData\Local\Programs\Python\Python310\python.exe midi2vjoy.py -t
+</code></pre>
+
+h2. Special thanks to
+
+"参照元はこちら、 How to use MIDI controller as input":https://forum.falcon-bms.com/topic/23056/how-to-use-midi-controller-as-input?lang=ja
