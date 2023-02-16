@@ -4,5 +4,5 @@
 StreamDeck for DCS
 * [[StreamDeck SDK]] の日本語化
 
-ニュースリリース for DCS
-* [[News release for DCS]]
+MIDI + vJoy + midi2vjoy
+* [[MIDI + vJoy]]の説明
